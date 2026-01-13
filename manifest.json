@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Disable window.alert",
+  "version": "1.0",
+  "description": "Жёстко блокирует все вызовы window.alert, включая сохранённые ссылки",
+  "permissions": [
+    "scripting",
+    "webNavigation"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
